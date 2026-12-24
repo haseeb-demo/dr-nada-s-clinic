@@ -1,0 +1,301 @@
+{
+  "longitude": 73.0144339,
+  "input_id": "9fce22e7-8aaf-4731-92de-a1c39fd2bfc3",
+  "link": "https://www.google.com/maps/place/Dr.+Nada%27s+Clinic/data=!4m7!3m6!1s0x38dfbf2d903c8c3b:0x44d3b80306ce2bde!8m2!3d33.6903113!4d73.0144339!16s%2Fg%2F11qyldsh8x!19sChIJO4w8kC2_3zgR3ivOBgO400Q?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "4959509937803635678",
+  "title": "Dr. Nada's Clinic",
+  "categories": [
+    "Medical clinic"
+  ],
+  "category": "Medical clinic",
+  "address": "House 161 Street No. 47, F-10/4 F 10/4 F-10, Islamabad, 44000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "2–7 PM"
+    ],
+    "Monday": [
+      "11 AM–5 PM"
+    ],
+    "Saturday": [
+      "11 AM–5 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "11 AM–5 PM"
+    ],
+    "Tuesday": [
+      "11 AM–5 PM"
+    ],
+    "Wednesday": [
+      "11 AM–5 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 334 1111028",
+  "plus_code": "M2R7+4Q Islamabad, Pakistan",
+  "review_count": 925,
+  "review_rating": 4.7,
+  "reviews_per_rating": {
+    "1": 58,
+    "2": 7,
+    "3": 7,
+    "4": 26,
+    "5": 827
+  },
+  "latitude": 33.6903113,
+  "longtitude": 73.0144339,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiYGE-qy5OSmCflGMuigN-KO_j1KjXaqrfjvhEkwnBF-EkJFmF_2NsQS_HvtowPLi0CCPmwr6nf2pvhYmbXbZt8Nx5SIQwIWIqyKJB8NS8eZca4K4I7YsxmSG_39Dmq8nO9KYGB=w408-h544-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x38dfbf2d903c8c3b:0x44d3b80306ce2bde",
+  "street_view_url": "",
+  "place_id": "ChIJO4w8kC2_3zgR3ivOBgO400Q",
+  "images": [
+    {
+      "title": "All",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb70mnr8PJCn0y6C6s0AbtPi45Xayr3qk_XsxPsDpahS0FJ2Qp3VCKMVlav6Kg_HfBOmdlIcABOinJwBAMUObNaZjmBq3PbXJHVfuq1N72gFPyWj_d0Qu31NKR6s9ZeX3n_D4ZJo=w224-h298-k-no"
+    },
+    {
+      "title": "By owner",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7o5X5aaali2-sjkUgXgAWqKocCb3nY03zb5kvD63t52VOKwlNkYcrGuRSfLIau1iH7EA4VUP4tw-lwjBN8gKjD1y8giJI_rUCzi7NcfB0Wg0wZ90EGxfFKJ3N9T38M6L463D6r=w224-h298-k-no"
+    },
+    {
+      "title": "Videos",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7o-tW-KZG9iVnOOKgf5lA8lNJXyMxT2qBLFHbU-FqehDaBTbhKV83BZVnXIaaS_kbs0hNDrn_hq4yhK6hOnw6kC63yQtoXLqb_bOR_kO7bFMbRBoi8yXzjoOC4w6UDcBzKES3qEQ=w238-h298-k-no"
+    }
+  ],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "100356745241919674897",
+    "name": "Dr. Nada's Clinic (Owner)",
+    "link": "https://www.google.com/maps/contrib/100356745241919674897"
+  },
+  "complete_address": {
+    "borough": "F-10/4 F 10/4 F-10",
+    "street": "House 161 Street No. 47",
+    "city": "Islamabad",
+    "postal_code": "44000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible restroom",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "amenities",
+      "name": "Amenities",
+      "options": [
+        {
+          "name": "Restroom",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "name": "Planning",
+      "options": [
+        {
+          "name": "Appointment required",
+          "enabled": true
+        },
+        {
+          "name": "Appointments recommended",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Ifra Z",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLtrsRv0Qz03LhLJ6OCtNnF1KsUO7DwUaeeaDm59AC9s-vY9Q=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I had such a wonderful experience getting my lip fillers done by Dr. Nada! 💕 She is extremely professional, gentle, and attentive throughout the whole procedure. I really appreciated how she listened to what I wanted and enhanced my lips while keeping the results natural and elegant.\n\nI’m genuinely so happy with the shape, volume, and overall finish. The results look beautiful and balanced, exactly what I was hoping for. Highly recommend Dr. Nada to anyone considering lip fillers! ✨💋",
+      "Images": null,
+      "When": "3 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xreVN6aHVRMHRWTUdOcmVIYzNVRGRHVkhWSlFXYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101451973964376840144/reviews?hl=en-US",
+      "posted_at_unix_micros": 1787580632106895,
+      "updated_at_unix_micros": 1787580632106895,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I had such a wonderful experience getting my lip fillers done by Dr. Nada! 💕 She is extremely professional, gentle, and attentive throughout the whole procedure. I really appreciated how she listened to what I wanted and enhanced my lips while keeping the results natural and elegant.\n\nI’m genuinely so happy with the shape, volume, and overall finish. The results look beautiful and balanced, exactly what I was hoping for. Highly recommend Dr. Nada to anyone considering lip fillers! ✨💋",
+      "text_translated": "",
+      "published_at": "2026-08-24T14:10:32.106895Z"
+    },
+    {
+      "Name": "Saira Rashid",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKRafCefkkqb7hBC_x05wD4Kn36SDxDNxI4L_u7PB7CJZCgZg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I had an amazing experience with Dr. Nada and her entire team. Dr. Nada is incredibly professional, knowledgeable, and genuinely caring. She takes the time to listen to every concern and explains everything clearly, making you feel comfortable and confident throughout the treatment.\n\nA special thanks to Allezy, who was absolutely wonderful. She is kind, friendly, and exceptionally attentive. Her warm attitude, patience, and excellent care made my experience even more pleasant. She goes above and beyond to make every patient feel welcomed and well looked after.\n\nI highly recommend Dr. Nada and her outstanding team to anyone looking for high-quality care and exceptional service. Thank you all for your dedication and professionalism!",
+      "Images": null,
+      "When": "5 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s4eFowOVFUbG95WkcxcU5XZGZibVp5U25aME5uYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114329164513539075168/reviews?hl=en-US",
+      "posted_at_unix_micros": 1784699250253436,
+      "updated_at_unix_micros": 1784699250253436,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I had an amazing experience with Dr. Nada and her entire team. Dr. Nada is incredibly professional, knowledgeable, and genuinely caring. She takes the time to listen to every concern and explains everything clearly, making you feel comfortable and confident throughout the treatment.\n\nA special thanks to Allezy, who was absolutely wonderful. She is kind, friendly, and exceptionally attentive. Her warm attitude, patience, and excellent care made my experience even more pleasant. She goes above and beyond to make every patient feel welcomed and well looked after.\n\nI highly recommend Dr. Nada and her outstanding team to anyone looking for high-quality care and exceptional service. Thank you all for your dedication and professionalism!",
+      "text_translated": "",
+      "published_at": "2026-07-22T05:47:30.253436Z"
+    },
+    {
+      "Name": "Ayesha Izhar",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJ3TdA5mhN2wfgUBodssmoFEgG8t8y5vKodxr3m0ACzUejT3w=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I’ve recently got my procedures done from doctor nada. And it’s been exceptional for me. The service, staff, quality everything is to the satisfactory. Doctor nada herself deals with such patience and care, would definitely recommend coming back each time.",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KaFdsQkVha0o2VWxWb1pXRkVkV2hNVTNSNWJYYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/103619454197741410000/reviews?hl=en-US",
+      "posted_at_unix_micros": 1794229442734433,
+      "updated_at_unix_micros": 1794229442734433,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I’ve recently got my procedures done from doctor nada. And it’s been exceptional for me. The service, staff, quality everything is to the satisfactory. Doctor nada herself deals with such patience and care, would definitely recommend coming back each time.",
+      "text_translated": "",
+      "published_at": "2026-11-09T13:04:02.734433Z"
+    },
+    {
+      "Name": "Uraiza Khan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJAxpmcsmt9C6nBwM4t2a_-qbJiOSPAxn7x4XBam6rWS9uriA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I got some of my sessions for my under eye and got prp done as well. Their services are incredible. And I genuinely got the results I wanted. Plus their hyra facial is the best in both twin cities. Highly recommended for anyone looking for a great dermatologist. 🥰♥️",
+      "Images": null,
+      "When": "4 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205dk1rUTBNM3BGUm5wUFVsTXRNbTVOWW1aM1MwRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/102155631843553261914/reviews?hl=en-US",
+      "posted_at_unix_micros": 1785589015817254,
+      "updated_at_unix_micros": 1785589015817254,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I got some of my sessions for my under eye and got prp done as well. Their services are incredible. And I genuinely got the results I wanted. Plus their hyra facial is the best in both twin cities. Highly recommended for anyone looking for a great dermatologist. 🥰♥️",
+      "text_translated": "",
+      "published_at": "2026-08-01T12:56:55.817254Z"
+    },
+    {
+      "Name": "nayab",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJLXrDS10auvjq5DGh324WRA9h5l6KUv9r5DaDijlUzUtX3yg=s120-c-rp-mo-ba12-br100",
+      "Rating": 1,
+      "Description": "Totally unsatisfactory. High charges for basic treatments. And the dr does not guide the patients well. The consultation looks like talking to a wall. Very non professional. The hydra facial is okay. But consultation is not good. Consultation is good only for celebrities.",
+      "Images": null,
+      "When": "2 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSclpFTklUMlZsT1dNM1JpMVlUell6TkRGblVtYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/102968485208894124147/reviews?hl=en-US",
+      "posted_at_unix_micros": 1790754008542809,
+      "updated_at_unix_micros": 1790754008542809,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Totally unsatisfactory. High charges for basic treatments. And the dr does not guide the patients well. The consultation looks like talking to a wall. Very non professional. The hydra facial is okay. But consultation is not good. Consultation is good only for celebrities.",
+      "text_translated": "",
+      "published_at": "2026-09-30T07:40:08.542809Z"
+    },
+    {
+      "Name": "Mahroo Rajpoot",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVexntNl7tzyeCsEsi7xReyLlXIJX-C8UQRB8BHadwHIk5m_wxG=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "\"Dr nada hasan is an amazing skin specialist. I went in with severe acne and stubborn scars that I had struggled with for years. She took her time, listened carefully to my concerns, and explained my treatment options in simple words. She never rushed the appointment. The clinic is very clean and calm, and the front desk staff is warm and polite. After following her prescribed skin care routine, my skin has cleared up completely. I am so grateful and highly recommend her!\"",
+      "Images": null,
+      "When": "3 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25welNHRjRORU5wT1VKcFdrUTFja00yYTNGTlRtYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/118092287238632620360/reviews?hl=en-US",
+      "posted_at_unix_micros": 1789220114142082,
+      "updated_at_unix_micros": 1789220114142082,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "\"Dr nada hasan is an amazing skin specialist. I went in with severe acne and stubborn scars that I had struggled with for years. She took her time, listened carefully to my concerns, and explained my treatment options in simple words. She never rushed the appointment. The clinic is very clean and calm, and the front desk staff is warm and polite. After following her prescribed skin care routine, my skin has cleared up completely. I am so grateful and highly recommend her!\"",
+      "text_translated": "",
+      "published_at": "2026-09-12T13:35:14.142082Z"
+    },
+    {
+      "Name": "Khadija Tariq",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLomy6ddsA9M3vJZHKbPn-Uqkrp5Q30Nm157AVv4uOK8bS9ZA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Got my hydra facial done by sumbal, she is really sweet! Amazing over all experience.\nAlso, got consultation done by dr Nada, she has always been kind",
+      "Images": null,
+      "When": "2 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4WVUzZGxVMGhNUVhaV1VWRlpUbnBJVWsxMlJWRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/111567852734433411410/reviews?hl=en-US",
+      "posted_at_unix_micros": 1792242664866799,
+      "updated_at_unix_micros": 1792242664866799,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Got my hydra facial done by sumbal, she is really sweet! Amazing over all experience.\nAlso, got consultation done by dr Nada, she has always been kind",
+      "text_translated": "",
+      "published_at": "2026-10-17T13:11:04.866799Z"
+    },
+    {
+      "Name": "Muqaddas Noor",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJffbc5LbTXg7sWz2PMOn9AXqxIK5yHoGupXINxNgKtBS6OuQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "my overall experience was good, i took 3 sessions of hydra and PRP so far, results are excellent. Dr nada and staff, both are very polite and professional. 5 star ratings 🔥",
+      "Images": null,
+      "When": "4 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOUlZXd3RhVUk0YW0xM2IwWkRaVGhoY2twVFpWRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/115123938930311797814/reviews?hl=en-US",
+      "posted_at_unix_micros": 1786539854075475,
+      "updated_at_unix_micros": 1786540110407203,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "my overall experience was good, i took 3 sessions of hydra and PRP so far, results are excellent. Dr nada and staff, both are very polite and professional. 5 star ratings 🔥",
+      "text_translated": "",
+      "published_at": "2026-08-12T13:04:14.075475Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
